@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_daterecode",
+  "source_file": "SASStudio/DATARECODE.sas",
+  "source_blob_sha": "dabbaa10f85e6527efbd4eac02c984126cff5624",
+  "source_commit": "9e64854fc2efe9ed614da80d69aaea4902b05106",
+  "notes": "Extracts day/month/year components from the date field via Day()/month()/year(). Mock data: 12 SAS-date values built with input()/mmddyy10. to match a PROC-IMPORT-produced date column; script logic and PROC options unchanged, only a trailing PROC PRINT added to surface output."
+}

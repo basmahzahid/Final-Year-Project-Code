@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_otherrecode",
+  "source_file": "SASStudio/OTHERRECODE.sas",
+  "source_blob_sha": "b73a38c56606e8b139c4a5a3dce03a1d875195bb",
+  "source_commit": "9e64854fc2efe9ed614da80d69aaea4902b05106",
+  "notes": "SELECT/WHEN recode of manner_of_death and threat_level into readable labels. Mock data: pipe-delimited manner_of_death/threat_level pairs (dlm='|') so the 'shot and Tasered' value with embedded spaces survives intact, matching the script's WHEN literal; trailing PROC PRINT added."
+}

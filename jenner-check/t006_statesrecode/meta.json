@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_statesrecode",
+  "source_file": "SASStudio/STATESRECODE.sas",
+  "source_blob_sha": "f80d9049ac00b919d3c26488482fa80a5c11f2d9",
+  "source_commit": "9e64854fc2efe9ed614da80d69aaea4902b05106",
+  "notes": "IF/THEN chain mapping US state abbreviation to Census region (Midwest/Northeast/Southeast/Southwest/West). Mock data: one state per region; missing trailing RUN; added, then a PROC PRINT."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_genderrecode",
+  "source_file": "SASStudio/GENDERRECODE.sas",
+  "source_blob_sha": "b571776d2abd0bfea9ae1cfdb73eaa47b6e55f6b",
+  "source_commit": "9e64854fc2efe9ed614da80d69aaea4902b05106",
+  "notes": "SELECT/WHEN recode of gender M/F to Male/Female (otherwise passthrough). Mock data: 10 gender codes including an unmapped 'U' to exercise the otherwise branch; trailing PROC PRINT added."
+}
