@@ -1,0 +1,14 @@
+
+  Obs  state     Region
+-----  -----  ---------
+    1  IL     Midwest
+    2  NY     Northeast
+    3  FL     Southeast
+    4  TX     Southwest
+    5  CA     West
+    6  OH     Midwest
+    7  MA     Northeast
+    8  GA     Southeast
+    9  AZ     Southwest
+   10  OR     West
+

@@ -1,0 +1,14 @@
+
+  Obs   manner_of_death     MannerofDeath  threat_level   threatlevel
+-----  ----------------  ----------------  ------------  ------------
+    1  shot              Shot              attack        Attack
+    2  shot              Shot              other         Other
+    3  shot              Shot              undetermined  Undetermined
+    4  shot and Tasered  Shot and Tasered  attack        Attack
+    5  shot              Shot              other         Other
+    6  shot              Shot              undetermined  Undetermined
+    7  shot              Shot              attack        Attack
+    8  shot and Tasered  Shot and Tasered  other         Other
+    9  shot              Shot              attack        Attack
+   10  shot              Shot              undetermined  Undetermined
+

@@ -1,0 +1,37 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA import
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote import (12 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA import
+
+
+NOTE: Read 12 rows from import.
+NOTE: Wrote import (12 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA import
+
+
+NOTE: Read 12 rows from import.
+NOTE: Wrote import (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA import
+
+
+NOTE: Read 12 rows from import.
+NOTE: Wrote import (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=import
+
+NOTE: PROC PRINT completed: 12 observations printed, 4 variables

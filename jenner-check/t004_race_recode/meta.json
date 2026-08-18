@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_race_recode",
+  "source_file": "SASStudio/RACE_RECODE.sas",
+  "source_blob_sha": "25e01d86d4c4c9b9ea8a4236a877cece44d186ff",
+  "source_commit": "9e64854fc2efe9ed614da80d69aaea4902b05106",
+  "notes": "SELECT/WHEN recode of single-letter race codes into both a text label and a binary numeric code. Mock data: one row per race code (W/B/N/A/H/O); trailing PROC PRINT added."
+}

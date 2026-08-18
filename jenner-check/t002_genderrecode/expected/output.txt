@@ -1,0 +1,14 @@
+
+  Obs  gender  NewGender
+-----  ------  ---------
+    1  M       Male
+    2  F       Female
+    3  M       Male
+    4  U       U
+    5  F       Female
+    6  M       Male
+    7  M       Male
+    8  F       Female
+    9  U       U
+   10  M       Male
+

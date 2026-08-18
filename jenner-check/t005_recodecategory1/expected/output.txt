@@ -1,0 +1,14 @@
+
+  Obs                armed  Armed_Category
+-----  -------------------  --------------
+    1  unarmed              Unarmed
+    2  toy weapon           Toy Weapon
+    3  undetermined         Undetermined
+    4  claimed to be armed  False Claim
+    5  wasp spray           Other Weapon
+    6  gun                  Gun
+    7  baseball bat         Blunt Weapon
+    8  walking stick        Rods
+    9  vehicle              Vehicle
+   10  machete              Sharp Weapon
+

@@ -1,0 +1,14 @@
+
+  Obs  race  Race_Label  Race_Coded
+-----  ----  ----------  ----------
+    1  W     White       0
+    2  B     Black       1
+    3  N     Native      1
+    4  A     Asian       1
+    5  H     Hispanic    0
+    6  O     Other       0
+    7  W     White       0
+    8  B     Black       1
+    9  H     Hispanic    0
+   10  A     Asian       1
+

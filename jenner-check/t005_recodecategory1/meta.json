@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_recodecategory1",
+  "source_file": "SASStudio/RECODECATEGORY1.sas",
+  "source_blob_sha": "fc3cd5d34acbbbaa37bbcfe083760b567113dd01",
+  "source_commit": "9e64854fc2efe9ed614da80d69aaea4902b05106",
+  "notes": "Long IF/THEN chain bucketing the free-text 'armed' field into weapon categories (Unarmed, Toy Weapon, Gun, Blunt Weapon, Rods, Vehicle, Sharp Weapon, etc). Mock data: one value picked from each category bucket the script defines; missing trailing RUN; added, then a PROC PRINT."
+}
